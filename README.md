@@ -71,6 +71,7 @@
 - [Elicit](https://elicit.com/): AI research assistant that extracts data, synthesizes themes, and analyzes across thousands of papers instantly. `Freemium`
 - [Consensus](https://consensus.app/): An AI search engine that reads peer-reviewed research papers to give you evidence-based answers. `Freemium`
 - [NotebookLM](https://notebooklm.google/): Google's localized AI note-taking assistant that utilizes personalized document uploads to generate structured summaries, cross-citations, and audio deep-dives. `Free`
+- [PaperFlow](https://paperflow.one/): Translated reading views, method and limitation summaries, and Markdown notes for research PDFs with selectable text; verify against the source. `Commercial`
 - [Perplexity AI](https://www.perplexity.ai/): An AI-powered conversational engine that serves as an excellent starting point for quick lit-review overviews with direct inline citations. `Freemium`
 - [ResearchRabbit](https://www.researchrabbit.ai/): Visually maps and organizes citation networks to assist in automatically uncovering overlooked, related research papers. `Free`
 - [SciSpace (Typeset)](https://typeset.io/): Comprehensive AI copilot designed for parsing complex formulas, explaining text, and accelerating academic writing. `Freemium`
