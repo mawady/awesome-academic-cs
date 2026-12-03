@@ -399,6 +399,7 @@
 
 ## Related
  
+- [awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai) — Curated robotics and embodied AI references for finding simulators, datasets, and benchmarks for teaching and research. `Free`
 - [awesome-computer-vision-resources](https://github.com/mawady/awesome-cv): Structured learning reference for computer vision: from image fundamentals to research frontiers.
 - [awesome-computer-vision-tools](https://github.com/mawady/awesome-computer-vision-tools): Curated tools for the full CV pipeline: training, data augmentation, experiment tracking, inference, edge deployment, and MLOps.
 - [cv-recipes](https://github.com/mawady/cv-recipes): Practical computer vision recipes for educational and research use (Python / Colab notebooks).
