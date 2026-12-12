@@ -68,6 +68,7 @@
 
 ## AI Tools for Research
 
+- [Alfred Scholar](https://www.alfredscholar.com/): Research workspace combining source-cited Q&A over uploaded papers, eight research agents, and a live LaTeX editor with verified citations. `Freemium`
 - [Elicit](https://elicit.com/): AI research assistant that extracts data, synthesizes themes, and analyzes across thousands of papers instantly. `Freemium`
 - [Consensus](https://consensus.app/): An AI search engine that reads peer-reviewed research papers to give you evidence-based answers. `Freemium`
 - [NotebookLM](https://notebooklm.google/): Google's localized AI note-taking assistant that utilizes personalized document uploads to generate structured summaries, cross-citations, and audio deep-dives. `Free`
