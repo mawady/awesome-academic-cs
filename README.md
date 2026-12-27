@@ -310,6 +310,7 @@
 - [VSCode + LaTeX Workshop](https://code.visualstudio.com/): Modern setup combining Microsoft's IDE with the premier LaTeX compilation plugin suite. [[GitHub (LaTeX Workshop)](https://github.com/James-Yu/LaTeX-Workshop)] *(Recommended for power users)* `Open Source`
 - [LyX](https://www.lyx.org/): WYSIWYM (What You See Is What You Mean) editor abstracted for individuals who prefer visual document structuring without manual code adjustments. `Open Source`
 - [Overleaf](https://www.overleaf.com/): Real-time cloud-collaborative LaTeX editor offering instant preview compiling, requiring zero local compilation setup. *(Highly Recommended for collaboration)* `Freemium`
+- [Draft & Ledger Complete Academic Publishing Bundle](https://draftledger.store/products/complete-academic-publishing-bundle): Downloadable set of eight academic kits with LaTeX templates for reviewer responses, figures and tables, theses, posters, Beamer talks and academic CVs, plus spreadsheet workbooks for literature reviews, submission tracking and revisions. `Commercial`
 
 ---
 
