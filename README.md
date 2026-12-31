@@ -202,6 +202,7 @@
 - [Mendeley Reference Manager](https://www.mendeley.com/): Cloud-centric citation management ecosystem managed by Elsevier featuring built-in PDF annotations. `Freemium`
 - [EndNote](https://endnote.com/): Heavyweight, enterprise commercial reference suite tailored for global medical and scientific laboratory publishing pipelines. `Commercial`
 - [Paperpile](https://paperpile.com/): High-velocity, web-native reference system with flawless Google Docs and Overleaf integration. `Commercial`
+- [Protomatter](https://atavacron.com/protomatter/references/): Checks pasted DOIs and PMIDs against Crossref and Europe PMC for official retractions, expressions of concern and corrections. `Free`
 
 ---
 
